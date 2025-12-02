@@ -1,0 +1,30 @@
+<app-default-login-layout
+  title="Login into you account!"
+  primaryBtnText="Login Now"
+  secondaryBtnText="Signup Now"
+  (submit)="submit()"
+  (navigate)="navigate()"
+  [disablePrimaryBtn]="!loginForm.valid"
+>
+  <form [formGroup]="loginForm">
+    <app-primary-input
+      formControlName="email"
+      inputName="email"
+      type="email"
+      placeHolder="Enter your email"
+      label="Email Address"
+    >
+      <img class="icon" src="/assets/icons/email.png" alt="Email icon" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="password"
+      inputName="password"
+      type="password"
+      placeHolder="Enter your password"
+      label="Password"
+    >
+      <img class="icon" src="/assets/icons/password.png" alt="Password icon" />
+    </app-primary-input>
+    <span>Forgot Password</span>
+  </form>
+</app-default-login-layout>
